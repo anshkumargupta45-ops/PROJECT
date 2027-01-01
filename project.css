@@ -25,10 +25,11 @@ body {
 }
 
 .logo {
-    font-size: 24px;
-    font-weight: bold;
+    font-size: 28px;
+    font-weight: bolder;
     letter-spacing: 2px;
     font-family:'Times New Roman', Times, serif;
+    border-bottom: 2px solid #e60000;
 }
 
 .logo span {
@@ -46,6 +47,10 @@ body {
 
 .menu a:hover {
     color: #e60000;
+}
+input:hover{
+    box-shadow: 0 4px 12px #e60000;
+    border-color: none;
 }
 
 /* Hero Banner */
